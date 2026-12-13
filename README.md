@@ -12,6 +12,15 @@ INDOOR · FIELDS · WATER · STREET · MOUNTAIN · HISTORIC. One click picks the
 
 The data is in [Placements.WBSps.ca](https://github.com/WardBeckSystems/Placements.WBSps.ca): one JSON file per placement, its patch list (channel, name, mic type, pattern, position) first. `src/modules/venue/pick.ts` in the XTM draws them and `tools/check-places.mjs` checks them.
 
+## Files
+
+| File | Job |
+|---|---|
+| `web/index.ts` | The catalogue (`SPORTS`, the files of Placements.WBSps.ca) and the view (`SportsView`) of the picked place |
+| `test/module-test.json` | The view, the models and the API keys that `tools/module-test.mjs` of the XTM checks |
+
 Test procedure and link check: [TEST.md](TEST.md).
+
+## Licence
 
 Copyright (c) 2016 Tony Kuzub, contributor and maintainer (i@like.audio). Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Ward-Beck Systems is a trademark (Ward-Beck.com - Ward-Beck.ca).
