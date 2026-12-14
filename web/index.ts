@@ -13,7 +13,7 @@
  * Used by: src/app.ts (SportsView), src/app/lower-unit-switcher.ts (SPORTS).
  */
 
-import { PickView, catalogue } from '../../src/modules/venue/pick';
+import { PickView, catalogue } from '../../../../src/modules/venue/pick';
 
 /** The catalogue of fields. Why: the drop-up lists it, and the view draws the picked one. */
 export const SPORTS = catalogue('sports'); // The files of the placements (Placements.WBSps.ca).
