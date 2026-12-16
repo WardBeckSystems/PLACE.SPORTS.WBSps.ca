@@ -1,8 +1,8 @@
 # PLACE.SPORTS.WBSps.ca
 
-The **SPORTS** rack of the Ward-Beck XTM: every Olympic field of play — summer, winter, and the sports the Games
-dropped — in one rack. Pick the field from the footer's SPORTS drop-up, which lists the fields in columns:
-INDOOR · FIELDS · WATER · STREET · MOUNTAIN · HISTORIC. One click picks the field and opens the rack.
+The **SPORTS** bucket of the Ward-Beck XTM: every Olympic field of play — summer, winter, and the sports the Games
+dropped — in one bucket. Pick the field from the footer's SPORTS drop-up, which lists the fields in columns:
+INDOOR · FIELDS · WATER · STREET · MOUNTAIN · HISTORIC. One click picks the field and opens the bucket.
 
 | | |
 |---|---|

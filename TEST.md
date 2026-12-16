@@ -1,6 +1,6 @@
 # Test: SPORTS
 
-SPORTS: every Olympic field of play in one rack, picked from the PLACEMENT drop-up's columns.
+SPORTS: every Olympic field of play in one bucket, picked from the PLACEMENT drop-up's columns.
 
 ## Automated test
 
@@ -26,7 +26,7 @@ the scratch folder.
 
 Start the Audio Tap (`http://localhost:8467`) and open the XTM.
 
-1. Open PLACEMENT → SPORTS. The rack shows the place (M456, eight wide), the POSITION picked (M456B) and the MASTER (M477).
+1. Open PLACEMENT → SPORTS. The bucket shows the place (M456, eight wide), the POSITION picked (M456B) and the MASTER (M477).
 2. Click a column: the M456B shows its name and source; BACK / NEXT step through the sixteen positions.
 3. Drag the column across the floor: its pan follows (watch the M477 VU and the meters as it moves).
 4. Pick another field from the columns: its marks and names show; the sources and levels stay.
