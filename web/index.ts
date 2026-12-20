@@ -20,5 +20,5 @@ export const SPORTS = catalogue('sports'); // The files of the placements (Place
 
 /** The SPORTS view: the picked place of the venue kit with this catalogue. */
 export class SportsView extends PickView {
-  constructor(el: HTMLElement) { super(el, 'sports', SPORTS); }
+  constructor(element: HTMLElement) { super(element, 'sports', SPORTS); }
 }
