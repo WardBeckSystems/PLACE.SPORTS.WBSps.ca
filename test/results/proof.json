@@ -84,16 +84,16 @@
  },
  "sets": {
   "59f278214fe1": [
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/.github/workflows/links.yml",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/LICENSE",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/NOTICE",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/README.md",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/TEST.md",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/module-interface.json",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/test/golden/sports.json",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/test/module-test.json",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/test/run.mjs",
-   "Placements.WBSps.ca/Places/PLACE.SPORTS.WBSps.ca/web/index.ts"
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/.github/workflows/links.yml",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/LICENSE",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/NOTICE",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/README.md",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/TEST.md",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/module-interface.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/test/golden/sports.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/test/module-test.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/test/run.mjs",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SPORTS.WBSps.ca/web/index.ts"
   ]
  }
 }

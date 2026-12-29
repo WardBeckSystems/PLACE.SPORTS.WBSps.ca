@@ -4,7 +4,7 @@
  * Games dropped, in one rack. The user picks the field from the columns of the drop-up.
  *
  * The fields are data (Placements.WBSps.ca, one file for each field of play: sports that share a venue share the
- * file). The picked place of the venue kit draws and mixes them (src/modules/venue/pick.ts; PLACE.STAGE.WBSps.ca/rust/
+ * file). The picked place of the venue kit draws and mixes them (src/modules/venue/pick.ts; SUB MODULE - PLACE.STAGE.WBSps.ca/rust/
  * venues of the TAP, /api/sports → wbs-sports-mix).
  *
  * Why: the user asked for it (user, 2026-12-09: "I would like each of these microphone venues created", "a place and
